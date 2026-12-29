@@ -11,8 +11,8 @@ The remote has 4 modes; econo, vent, 20 min/hr, and off. Econo runs the system w
 | Mode | Red (R) | Blue (Bl) | Green (G) | Black (W) |
 | --- | --- | --- | --- | --- |
 | **Econo** | 5V | - | 3.4V | 3.1V |
-| **Vent** | 5V | - | 3.4V | 3.1V |
-| **20 min/hr** | 5 | - | 4.4V | 2.0V |
+| **Vent** | 5V | - | 3.4V | 2.0V |
+| **20 min/hr** | 5V | - | 4.4V | 2.0V |
 | **Off** | 5V | - | 1.4V | 2.0V |
 
 > ***Note:** The black wire connected to the W terminal.
