@@ -52,6 +52,6 @@ TFT 0.85 shield (display)
 -------------------------
 Faceplate
 ```
-
+x
 ![assembly](./img/assembly.png)
 
